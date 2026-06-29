@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Key Docs | The Invisible Back Office</title>
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script crossorigin src="https://unpkg.com/react@18/umd/react.production.min.js"></script>
+    <script crossorigin src="https://unpkg.com/react-dom@18/umd/react-dom.production.min.js"></script>
+    <script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
+</head>
+<body>
+    <div id="root"></div>
+
+    <script type="text/babel">
+        const MailIcon = () => (
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+            <rect width="20" height="16" x="2" y="4" rx="2"/>
+            <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/>
+          </svg>
+        );
+
+        const CalendarIcon = () => (
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+            <rect width="18" height="18" x="3" y="4" rx="2" ry="2"/>
+            <line x1="16" x2="16" y1="2" y2="6"/>
+            <line x1="8" x2="8" y1="2" y2="6"/>
+            <line x1="3" x2="21" y1="10" y2="10"/>
+          </svg>
+        );
+
+        const SpreadsheetIcon = () => (
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+            <rect width="18" height="18" x="3" y="3" rx="2" ry="2"/>
+            <line x1="3" x2="21" y1="9" y2="9"/>
+            <line x1="3" x2="21" y1="15" y2="15"/>
+            <line x1="9" x2="9" y1="9" y2="21"/>
+            <line x1="15" x2="15" y1="9" y2="21"/>
+          </svg>
+        );
+
+        const ArrowRight = () => (
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+            <path d="M5 12h14"/>
+            <path d="m12 5 7 7-7 7"/>
+          </svg>
+        );
+
+        function LandingPage() {
+          const stripeLink = "https://buy.stripe.com/dRm28q0Zy3Fb4TndmEf7i01";
+
+          return (
+            <div className="min-h-screen bg-[#FBFBFD] text-[#1D1D1F] font-sans selection:bg-blue-200">
+              
+              <nav className="w-full max-w-6xl mx-auto px-6 py-8 flex justify-between items-center">
+                <div className="font-semibold text-xl tracking-tight flex items-center gap-2">
+                  <div className="w-6 h-6 bg-black rounded-md flex items-center justify-center">
+                    <div className="w-2 h-2 bg-white rounded-sm"></div>
+                  </div>
+                  Key Docs
+                </div>
+                <a 
+                  href={stripeLink} 
+                  className="text-sm font-medium hover:text-gray-600 transition-colors"
+                >
+                  Get Beta Access
+                </a>
+              </nav>
+
+              <main className="w-full max-w-6xl mx-auto px-6 pt-20 pb-32">
+                <div className="max-w-4xl mx-auto text-center space-y-8">
+                  <h1 className="text-5xl md:text-7xl font-bold tracking-tight leading-[1.1]">
+                    The invisible back office <br className="hidden md:block"/>
+                    <span className="text-gray-400">for your life's logistics.</span>
+                  </h1>
+                  <p className="text-xl md:text-2xl text-gray-500 max-w-2xl mx-auto leading-relaxed">
+                    Stop acting as the filing cabinet for your family and properties. Forward your scattered invoices and documents to a digital vault that organizes them for you. Zero data entry required.
+                  </p>
+                  
+                  <div className="pt-8">
+                    <a 
+                      href={stripeLink}
+                      className="inline-flex items-center justify-center px-8 py-4 text-lg font-medium text-white bg-black rounded-full hover:bg-gray-800 transition-transform hover:scale-105 shadow-lg shadow-gray-200"
+                    >
+                      Secure My Beta Pass — $149
+                    </a>
+                    <p className="mt-4 text-sm text-gray-400 font-medium">One-time payment for 12 months (Retail: $49/mo)</p>
+                  </div>
+                </div>
+
+                {}
+                <div className="mt-32 max-w-5xl mx-auto">
+                  <div className="bg-white rounded-[2.5rem] p-8 md:p-12 shadow-[0_8px_30px_rgb(0,0,0,0.04)] border border-gray-100 flex flex-col md:flex-row items-center justify-center gap-8 md:gap-16">
+                    <div className="w-full md:w-72 bg-amber-50 rounded-xl p-6 border border-amber-100 shadow-sm transform -rotate-2 hover:rotate-0 transition-transform duration-300">
+                      <div className="flex items-center gap-3 mb-6">
+                        <div className="w-8 h-8 bg-blue-500 rounded-full opacity-20"></div>
+                        <div className="h-4 w-24 bg-gray-300 rounded opacity-50"></div>
+                      </div>
+                      <div className="space-y-3">
+                        <div className="h-2 w-full bg-gray-200 rounded opacity-60"></div>
+                        <div className="h-2 w-5/6 bg-gray-200 rounded opacity-60"></div>
+                        <div className="h-2 w-4/6 bg-gray-200 rounded opacity-60"></div>
+                      </div>
+                      <div className="mt-8 flex justify-between items-end border-t border-amber-200/50 pt-4">
+                        <div className="h-3 w-16 bg-gray-300 rounded opacity-50"></div>
+                        <div className="h-5 w-20 bg-gray-800 rounded opacity-70"></div>
+                      </div>
+                    </div>
+
+                    <div className="text-gray-300 rotate-90 md:rotate-0">
+                      <ArrowRight />
+                    </div>
+
+                    <div className="w-full md:w-80 bg-[#FBFBFD] rounded-2xl p-6 border border-gray-100 shadow-sm">
+                      <div className="flex items-center justify-between mb-6 pb-4 border-b border-gray-200">
+                        <span className="text-xs font-semibold text-gray-400 uppercase tracking-wider">Extracted Data</span>
+                        <span className="flex h-2 w-2 rounded-full bg-green-500"></span>
+                      </div>
+                      <div className="space-y-4">
+                        <div className="flex justify-between items-center">
+                          <span className="text-sm text-gray-500">Vendor</span>
+                          <span className="text-sm font-medium">Desert Pools LLC</span>
+                        </div>
+                        <div className="flex justify-between items-center">
+                          <span className="text-sm text-gray-500">Amount Due</span>
+                          <span className="text-sm font-medium">$125.00</span>
+                        </div>
+                        <div className="flex justify-between items-center">
+                          <span className="text-sm text-gray-500">Due Date</span>
+                          <span className="text-sm font-medium text-red-500">July 15</span>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                
+                {}
+                <div className="mt-32 max-w-5xl mx-auto">
+                    <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
+                        <div className="col-span-1 md:col-span-2 bg-white rounded-[2rem] p-10 border border-gray-100 shadow-[0_8px_30px_rgb(0,0,0,0.02)]">
+                            <div className="w-12 h-12 bg-blue-50 text-blue-600 rounded-2xl flex items-center justify-center mb-6">
+                                <MailIcon />
+                            </div>
+                            <h3 className="text-2xl font-semibold mb-3">Just Forward and Forget</h3>
+                            <p className="text-gray-500 leading-relaxed max-w-md">Whenever you receive an HVAC quote or utility bill, forward the email or snap a photo. No typing required.</p>
+                        </div>
+                        <div className="col-span-1 md:col-span-3 bg-gray-900 rounded-[2rem] p-10 border border-gray-800 text-white flex flex-col md:flex-row items-center justify-between gap-8">
+                            <h3 className="text-2xl font-semibold">Ready to clear the clutter?</h3>
+                            <a href={stripeLink} className="px-8 py-4 text-sm font-medium text-black bg-white rounded-full hover:bg-gray-100 transition-colors">
+                                Get Early Access
+                            </a>
+                        </div>
+                    </div>
+                </div>
+              </main>
+
+              <footer className="border-t border-gray-200 mt-20">
+                <div className="max-w-6xl mx-auto px-6 py-8 text-center text-sm text-gray-400">
+                  <p>© 2026 Key Docs Systems. All rights reserved.</p>
+                </div>
+              </footer>
+            </div>
+          );
+        }
+
+        const root = ReactDOM.createRoot(document.getElementById('root'));
+        root.render(<LandingPage />);
+    </script>
+</body>
+</html>
